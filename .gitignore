@@ -1,0 +1,34 @@
+# 内核模块编译产物
+*.o
+*.ko
+*.mod
+*.mod.c
+*.mod.o
+*.order
+*.symvers
+*.markers
+Module.symvers
+modules.order
+
+# 内核模块编译缓存 (.)
+.*.cmd
+..*.cmd
+
+# 静态库
+*.a
+
+# 可执行文件
+test/test_basic
+test/test_manager
+test/test_jitter
+
+# IDE/编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 系统文件
+.DS_Store
+Thumbs.db
